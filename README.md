@@ -1,6 +1,20 @@
-# TabGroup++
+<p align="center">
+  <img src="public/icons/icon-128.png" alt="TabGroup++ icon" width="96" />
+</p>
 
-TabGroup++ is a Chrome extension for managing native Chrome tab groups with a dedicated dashboard.
+<h1 align="center">TabGroup++</h1>
+
+<p align="center">
+  <img src="public/icons/logo.svg" alt="TabGroup++ logo" width="220" />
+</p>
+
+<p align="center">
+  Manage native Chrome tab groups with a dedicated dashboard, saved snapshots, drag-and-drop tab management, and one-click restore.
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/dashboard-dark-grid.png" alt="TabGroup++ dashboard in dark grid view" />
+</p>
 
 It does not replace Chrome tab groups with a separate abstraction. The extension is built around Chrome's native `tabGroups` and `tabs` APIs, and adds:
 
@@ -9,6 +23,32 @@ It does not replace Chrome tab groups with a separate abstraction. The extension
 - rename/color controls from the extension UI
 - drag-and-drop tab movement and tab reorder
 - a popup for quick actions
+
+## Screenshots
+
+### Popup
+
+<p>
+  <img src="docs/screenshots/popup.png" alt="TabGroup++ popup with quick actions" width="420" />
+</p>
+
+### Dashboard
+
+<p>
+  <img src="docs/screenshots/dashboard-light-grid.png" alt="TabGroup++ dashboard in light grid view" />
+</p>
+
+<p>
+  <img src="docs/screenshots/dashboard-dark-list.png" alt="TabGroup++ dashboard in dark list view" />
+</p>
+
+## At a glance
+
+| View | Purpose |
+| --- | --- |
+| <img src="public/icons/icon-32.png" alt="TabGroup++ icon" width="18" /> Popup | Quick actions for opening the dashboard, saving current tabs, and grouping highlighted tabs |
+| <img src="public/icons/icon-32.png" alt="TabGroup++ icon" width="18" /> Sidebar | Browse current session and saved/live groups |
+| <img src="public/icons/icon-32.png" alt="TabGroup++ icon" width="18" /> Detail panel | Inspect tabs, rename groups, recolor groups, move tabs, reorder tabs, and close/delete groups |
 
 ## What the extension does
 
@@ -52,6 +92,10 @@ The popup provides three actions:
 - **Group Highlighted Tabs**
   Creates a new native group from the currently highlighted tabs in the current window.
 
+<p>
+  <img src="docs/screenshots/popup.png" alt="Popup quick actions" width="420" />
+</p>
+
 ### 3. Dashboard sidebar
 
 The left panel shows:
@@ -82,6 +126,10 @@ Each group card supports:
 
 The right detail panel opens when you select a group card.
 
+<p>
+  <img src="docs/screenshots/dashboard-light-grid.png" alt="Dashboard sidebar and group detail in grid view" />
+</p>
+
 ### 4. Group detail view
 
 The right panel for a group supports:
@@ -101,6 +149,10 @@ Group state labels:
   The group exists only as a saved snapshot and is not currently live in Chrome.
 - **Repairing native parity**
   The group is expected to exist natively and the reconciler is trying to restore parity.
+
+<p>
+  <img src="docs/screenshots/dashboard-dark-list.png" alt="Group detail in list view" />
+</p>
 
 ### 5. Tab drag-and-drop
 
